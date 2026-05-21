@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "559786036818",
+    "project_id": "routinetrackeryash",
+    "storage_bucket": "routinetrackeryash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559786036818:android:b4b3bbfb19525da2d7598b",
+        "android_client_info": {
+          "package_name": "com.example.routinetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDweP7LVAYL_XVfu2PBtD_EF6Vyf7X7DPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
